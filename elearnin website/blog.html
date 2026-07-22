@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog & Tech Insights | Tech With Khaalid</title>
+  <meta name="description" content="Read programming tips, web development tutorials, mobile app insights, and 60-Day Full-Stack Challenge updates by Eng. Khaalid Cabdi Cabdulle.">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Google Fonts Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-icon-box">
+          <i class="bi bi-code-slash"></i>
+        </div>
+        <span>Tech With <span class="text-orange">Khaalid</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="founder.html">Founder</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <a href="dashboard.html" class="btn btn-custom-outline me-2"><i class="bi bi-speedometer2"></i> Dashboard</a>
+          <a href="courses.html" class="btn btn-custom-secondary"><i class="bi bi-rocket-takeoff-fill"></i> Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== SECTION 1: HERO ==================== -->
+  <header class="hero-section text-center py-4 py-md-5">
+    <div class="container">
+      <span class="badge-subtle-orange mb-3"><i class="bi bi-journal-richtext me-1"></i> Knowledge & Tutorials Hub</span>
+      <h1 class="hero-title mb-3">Tech With Khaalid <span class="text-gradient-orange">Official Blog</span></h1>
+      <p class="section-description px-2">Practical full-stack tutorials, mobile engineering guides, coding tips, and updates from Eng. Khaalid Cabdi Cabdulle's 60-Day Development Challenge.</p>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN ARTICLES SECTION ==================== -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <!-- SECTION 2: LATEST ARTICLES -->
+      <div class="mb-5">
+        <span class="section-tag">Featured Writes</span>
+        <h2 class="section-title mb-4">Latest Software Articles</h2>
+
+        <!-- Featured Big Article -->
+        <article class="course-card mb-5 overflow-hidden border">
+          <div class="row g-0 align-items-center">
+            <div class="col-lg-6">
+              <div class="course-img-wrapper" style="height: 100%; min-height: 240px; max-height: 360px;">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Full Stack Architecture" class="img-fluid w-100 h-100 object-fit-cover">
+                <span class="course-badge">Full-Stack Dev</span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="course-content p-4 p-md-5">
+                <div class="d-flex align-items-center gap-3 text-muted small mb-2 flex-wrap">
+                  <span><i class="bi bi-calendar3 text-orange me-1"></i> July 20, 2026</span>
+                  <span><i class="bi bi-person-circle text-navy me-1"></i> Eng. Khaalid Cabdi Cabdulle</span>
+                  <span><i class="bi bi-clock me-1"></i> 7 min read</span>
+                </div>
+                <h3 class="fw-bold text-navy mb-3"><a href="#" class="text-navy">Building Enterprise REST APIs with Node.js, Express & MongoDB</a></h3>
+                <p class="text-body mb-4">In this in-depth guide, Eng. Khaalid breaks down how to construct scalable backend API architectures. Learn route modularization, JWT authentication middleware, schema validation, and indexing for MongoDB databases.</p>
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                  <a href="#" class="btn btn-custom-primary rounded-pill"><i class="bi bi-book-open-fill me-1"></i> Read Full Guide <i class="bi bi-arrow-right ms-1"></i></a>
+                  <span class="badge-subtle-orange"><i class="bi bi-heart-fill me-1"></i> 482 Likes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article Grid -->
+        <div class="row g-4">
+          <!-- Article 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="course-card h-100 border">
+              <div class="course-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="Flutter Mobile Development">
+                <span class="course-badge" style="background: var(--primary);">Mobile Apps</span>
+              </div>
+              <div class="course-content p-4">
+                <div class="d-flex align-items-center gap-2 text-muted small mb-2">
+                  <span><i class="bi bi-calendar3 text-orange me-1"></i> July 18, 2026</span>
+                  <span><i class="bi bi-person-circle text-navy me-1"></i> Eng. Khaalid</span>
+                </div>
+                <h5 class="fw-bold text-navy mb-2"><a href="#" class="text-navy">Flutter & Firebase Authentication Flow</a></h5>
+                <p class="text-muted small mb-3">A practical tutorial on creating seamless login, signup, and user session persistence using Flutter and Firebase Auth.</p>
+                <a href="#" class="text-orange fw-semibold small">Read Tutorial <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="course-card h-100 border">
+              <div class="course-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="UI UX Design">
+                <span class="course-badge">UI/UX Design</span>
+              </div>
+              <div class="course-content p-4">
+                <div class="d-flex align-items-center gap-2 text-muted small mb-2">
+                  <span><i class="bi bi-calendar3 text-orange me-1"></i> July 15, 2026</span>
+                  <span><i class="bi bi-person-circle text-navy me-1"></i> Eng. Khaalid</span>
+                </div>
+                <h5 class="fw-bold text-navy mb-2"><a href="#" class="text-navy">Mastering Glassmorphism in Bootstrap 5</a></h5>
+                <p class="text-muted small mb-3">How to leverage backdrop filters, translucent gradients, and sleek box shadows to build modern web interfaces.</p>
+                <a href="#" class="text-orange fw-semibold small">Read Tutorial <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 4 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="course-card h-100 border">
+              <div class="course-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=600&q=80" alt="Cyber Security">
+                <span class="course-badge" style="background: var(--secondary);">Security</span>
+              </div>
+              <div class="course-content p-4">
+                <div class="d-flex align-items-center gap-2 text-muted small mb-2">
+                  <span><i class="bi bi-calendar3 text-orange me-1"></i> July 10, 2026</span>
+                  <span><i class="bi bi-person-circle text-navy me-1"></i> Eng. Khaalid</span>
+                </div>
+                <h5 class="fw-bold text-navy mb-2"><a href="#" class="text-navy">Securing Web Apps Against OWASP Top 10</a></h5>
+                <p class="text-muted small mb-3">Essential security practices for preventing XSS, SQL Injection, and CORS misconfigurations in modern applications.</p>
+                <a href="#" class="text-orange fw-semibold small">Read Tutorial <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 3: PROGRAMMING TIPS -->
+      <div class="mb-5 pt-3">
+        <span class="section-tag">Developer Hacks</span>
+        <h2 class="section-title mb-4">Programming Tips &amp; Best Practices</h2>
+
+        <div class="d-flex flex-column gap-3">
+
+          <!-- Tip 1 -->
+          <div class="glass-card p-3 p-md-4 d-flex align-items-start gap-3 border-start border-4 border-warning tip-row-item">
+            <div class="brand-icon-box flex-shrink-0" style="width:52px; height:52px; font-size:1.4rem;">
+              <i class="bi bi-code-square"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h5 class="fw-bold text-navy mb-0">Clean HTML5 Semantics</h5>
+                <span class="badge bg-navy text-white font-monospace">HTML5 / SEO</span>
+              </div>
+              <p class="text-muted small mb-0">Avoid generic <code>&lt;div&gt;</code> soup. Use <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> for improved SEO &amp; accessibility. Semantic elements help screen readers and search engine crawlers understand your page structure better.</p>
+            </div>
+          </div>
+
+          <!-- Tip 2 -->
+          <div class="glass-card p-3 p-md-4 d-flex align-items-start gap-3 border-start border-4 border-primary tip-row-item">
+            <div class="brand-icon-box flex-shrink-0" style="width:52px; height:52px; font-size:1.4rem; background: var(--secondary);">
+              <i class="bi bi-grid-fill"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h5 class="fw-bold text-navy mb-0">Bootstrap 5 Flex Grid</h5>
+                <span class="badge bg-orange text-white font-monospace">Bootstrap 5</span>
+              </div>
+              <p class="text-muted small mb-0">Use <code>row-cols-1 row-cols-md-2 row-cols-lg-3</code> and gutter utilities (<code>g-4</code>) for quick responsive layouts. Combine with <code>align-items-stretch</code> to ensure equal-height cards across all breakpoints.</p>
+            </div>
+          </div>
+
+          <!-- Tip 3 -->
+          <div class="glass-card p-3 p-md-4 d-flex align-items-start gap-3 border-start border-4 border-warning tip-row-item">
+            <div class="brand-icon-box flex-shrink-0" style="width:52px; height:52px; font-size:1.4rem;">
+              <i class="bi bi-phone-fill"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h5 class="fw-bold text-navy mb-0">Flutter State Management</h5>
+                <span class="badge bg-navy text-white font-monospace">Flutter Dev</span>
+              </div>
+              <p class="text-muted small mb-0">Separate UI from business logic using <code>Provider</code> or <code>Riverpod</code>. Keep your widgets stateless where possible and let the state management layer rebuild only the widgets that need to update — improving performance and maintainability.</p>
+            </div>
+          </div>
+
+          <!-- Tip 4 -->
+          <div class="glass-card p-3 p-md-4 d-flex align-items-start gap-3 border-start border-4 border-danger tip-row-item">
+            <div class="brand-icon-box flex-shrink-0" style="width:52px; height:52px; font-size:1.4rem; background: var(--secondary);">
+              <i class="bi bi-shield-lock-fill"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h5 class="fw-bold text-navy mb-0">Protect <code>.env</code> Files</h5>
+                <span class="badge bg-orange text-white font-monospace">DevOps / Security</span>
+              </div>
+              <p class="text-muted small mb-0">Never commit <code>.env</code> secret keys to GitHub. Always add <code>.env</code> to your <code>.gitignore</code> before your first commit. Use environment variables for API keys, DB passwords, and JWT secrets to prevent credential leaks.</p>
+            </div>
+          </div>
+
+          <!-- Tip 5 -->
+          <div class="glass-card p-3 p-md-4 d-flex align-items-start gap-3 border-start border-4 border-success tip-row-item">
+            <div class="brand-icon-box flex-shrink-0" style="width:52px; height:52px; font-size:1.4rem; background:linear-gradient(135deg,#198754,#0B2D63);">
+              <i class="bi bi-git"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h5 class="fw-bold text-navy mb-0">Git Commit Conventions</h5>
+                <span class="badge bg-navy text-white font-monospace">Git / GitHub</span>
+              </div>
+              <p class="text-muted small mb-0">Write clear, conventional commit messages: <code>feat: add login page</code>, <code>fix: resolve navbar overflow</code>, <code>chore: update dependencies</code>. This makes your repository history readable, helps teammates, and powers automatic changelog generation.</p>
+            </div>
+          </div>
+
+          <!-- Tip 6 -->
+          <div class="glass-card p-3 p-md-4 d-flex align-items-start gap-3 border-start border-4 border-info tip-row-item">
+            <div class="brand-icon-box flex-shrink-0" style="width:52px; height:52px; font-size:1.4rem; background:linear-gradient(135deg,#0dcaf0,#0B2D63);">
+              <i class="bi bi-server"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h5 class="fw-bold text-navy mb-0">Node.js Async / Await</h5>
+                <span class="badge bg-orange text-white font-monospace">Node.js / Backend</span>
+              </div>
+              <p class="text-muted small mb-0">Always wrap <code>async/await</code> in <code>try/catch</code> blocks. Use Express middleware for error handling and avoid callback hell by converting legacy callbacks with <code>util.promisify()</code>. Proper async error handling prevents silent crashes in production.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SECTION 4: LATEST NEWS -->
+      <div class="mb-2 pt-2">
+        <span class="section-tag">Platform Updates</span>
+        <h2 class="section-title mb-4">Latest News & 60-Day Challenge</h2>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-8">
+            <div class="glass-card-dark p-4 p-md-5 rounded-4 h-100">
+              <span class="badge bg-orange text-white px-3 py-1 mb-3"><i class="bi bi-broadcast me-1"></i> Live Challenge Update</span>
+              <h3 class="text-white fw-bold mb-3 fs-4 fs-md-3">Day 32: Debt & School Management Systems Code Release</h3>
+              <p class="text-white-50 mb-4">Eng. Khaalid Cabdi Cabdulle has released the complete architectural source code walkthrough for the Debt Management System and School Management System as part of the 60-Day Full-Stack Challenge series under Tech With Khaalid.</p>
+              <a href="founder.html" class="btn btn-custom-secondary rounded-pill"><i class="bi bi-play-circle-fill me-2"></i> Watch Full Project Walkthrough</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <div class="glass-card p-4 border h-100 d-flex flex-column justify-content-between">
+              <div>
+                <span class="badge bg-navy text-white mb-2">Community Workshop</span>
+                <h5 class="fw-bold text-navy mb-2">Free Web Development Bootcamp Workshop</h5>
+                <p class="text-muted small mb-3">Join our 3-day live online coding workshop covering HTML5, CSS3, and Bootstrap 5 for beginners.</p>
+              </div>
+              <small class="text-orange fw-bold"><i class="bi bi-calendar-check me-1"></i> Date: July 28 - 30, 2026</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 5: DISCOVER, SEARCH, POPULAR POSTS, CATEGORIES & TAGS (ROW LAYOUT) ==================== -->
+  <section class="section-padding bg-light-custom border-top">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Explore Topics</span>
+        <h2 class="section-title">Discover, Search & Filter</h2>
+        <p class="section-description px-2">Quickly search articles, view popular posts, explore categories, and browse popular tags—all in one row section.</p>
+      </div>
+
+      <!-- ROW LAYOUT FOR SEARCH, POPULAR POSTS, CATEGORIES, POPULAR TAGS -->
+      <div class="row g-4">
+        
+        <!-- ROW Item 1: Search Articles -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="glass-card p-4 h-100 border bg-white">
+            <h5 class="fw-bold text-navy mb-3"><i class="bi bi-search text-orange me-2"></i> Search Articles</h5>
+            <p class="text-muted small mb-3">Find specific tutorials, code examples, or challenge updates.</p>
+            
+            <div class="input-group mb-4">
+              <input type="text" class="form-control rounded-start-pill" placeholder="Search keywords...">
+              <button class="btn btn-custom-secondary rounded-end-pill" type="button"><i class="bi bi-search"></i></button>
+            </div>
+
+            <div class="p-3 bg-light-custom rounded-3 border">
+              <small class="text-navy fw-bold d-block mb-1"><i class="bi bi-lightning-fill text-orange me-1"></i> Popular Searches</small>
+              <small class="text-muted">Node.js, Flutter, Grid, Bootstrap 5, Figma</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROW Item 2: Popular Posts -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="glass-card p-4 h-100 border bg-white">
+            <h5 class="fw-bold text-navy mb-3"><i class="bi bi-fire text-orange me-2"></i> Popular Posts</h5>
+
+            <div class="sidebar-post-item d-flex align-items-center gap-2 mb-3 pb-2 border-bottom">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=150&q=80" alt="Popular 1" class="rounded-3" style="width: 50px; height: 50px; object-fit: cover;">
+              <div>
+                <h6 class="fw-bold mb-0" style="font-size:0.85rem;"><a href="#" class="text-navy">Bootstrap 5 Grid System</a></h6>
+                <small class="text-muted"><i class="bi bi-eye text-orange me-1"></i> 4,820 Views</small>
+              </div>
+            </div>
+
+            <div class="sidebar-post-item d-flex align-items-center gap-2 mb-3 pb-2 border-bottom">
+              <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=150&q=80" alt="Popular 2" class="rounded-3" style="width: 50px; height: 50px; object-fit: cover;">
+              <div>
+                <h6 class="fw-bold mb-0" style="font-size:0.85rem;"><a href="#" class="text-navy">Ethical Hacking Guide</a></h6>
+                <small class="text-muted"><i class="bi bi-eye text-orange me-1"></i> 3,650 Views</small>
+              </div>
+            </div>
+
+            <div class="sidebar-post-item d-flex align-items-center gap-2">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=150&q=80" alt="Popular 3" class="rounded-3" style="width: 50px; height: 50px; object-fit: cover;">
+              <div>
+                <h6 class="fw-bold mb-0" style="font-size:0.85rem;"><a href="#" class="text-navy">Python vs JS for AI</a></h6>
+                <small class="text-muted"><i class="bi bi-eye text-orange me-1"></i> 5,120 Views</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROW Item 3: Categories -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="glass-card p-4 h-100 border bg-white">
+            <h5 class="fw-bold text-navy mb-3"><i class="bi bi-folder-fill text-orange me-2"></i> Categories</h5>
+            <ul class="list-group list-group-flush rounded-3">
+              <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent ps-0 pe-0 py-2">
+                <span class="small"><i class="bi bi-code-slash text-orange me-2"></i> Full-Stack Web</span>
+                <span class="badge bg-navy rounded-pill">18</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent ps-0 pe-0 py-2">
+                <span class="small"><i class="bi bi-phone text-orange me-2"></i> Flutter Mobile</span>
+                <span class="badge bg-orange rounded-pill">14</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent ps-0 pe-0 py-2">
+                <span class="small"><i class="bi bi-shield-lock text-orange me-2"></i> Cyber Security</span>
+                <span class="badge bg-navy rounded-pill">9</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent ps-0 pe-0 py-2">
+                <span class="small"><i class="bi bi-palette text-orange me-2"></i> UI/UX Design</span>
+                <span class="badge bg-orange rounded-pill">12</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent ps-0 pe-0 py-2">
+                <span class="small"><i class="bi bi-cpu text-orange me-2"></i> AI & Data Science</span>
+                <span class="badge bg-navy rounded-pill">15</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ROW Item 4: Popular Tags -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="glass-card p-4 h-100 border bg-white">
+            <h5 class="fw-bold text-navy mb-3"><i class="bi bi-tags-fill text-orange me-2"></i> Popular Tags</h5>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#" class="badge-subtle-navy">#HTML5</a>
+              <a href="#" class="badge-subtle-orange">#CSS3</a>
+              <a href="#" class="badge-subtle-navy">#Bootstrap5</a>
+              <a href="#" class="badge-subtle-orange">#JavaScript</a>
+              <a href="#" class="badge-subtle-navy">#NodeJS</a>
+              <a href="#" class="badge-subtle-orange">#MongoDB</a>
+              <a href="#" class="badge-subtle-navy">#Flutter</a>
+              <a href="#" class="badge-subtle-orange">#Firebase</a>
+              <a href="#" class="badge-subtle-navy">#60DayChallenge</a>
+              <a href="#" class="badge-subtle-orange">#Figma</a>
+              <a href="#" class="badge-subtle-navy">#Python</a>
+              <a href="#" class="badge-subtle-orange">#CyberSecurity</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 6: FOOTER ==================== -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Footer Column 1 -->
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand text-white mb-3 d-inline-flex align-items-center gap-2" href="index.html">
+            <div class="brand-icon-box">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <span class="fs-4 fw-bold">Tech With <span class="text-orange">Khaalid</span></span>
+          </a>
+          <p class="text-white-50 mb-4 pe-lg-4">Empowering the next generation of software engineers with cutting-edge skills in Web Development, Mobile Apps, AI, and Modern System Architecture.</p>
+          <div class="d-flex gap-2">
+            <a href="https://github.com" target="_blank" class="social-icon-btn"><i class="bi bi-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon-btn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://facebook.com" target="_blank" class="social-icon-btn"><i class="bi bi-facebook"></i></a>
+            <a href="https://youtube.com" target="_blank" class="social-icon-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Footer Column 2 -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right text-orange me-1"></i> Home</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> All Courses</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right text-orange me-1"></i> About Us</a></li>
+            <li><a href="founder.html"><i class="bi bi-chevron-right text-orange me-1"></i> Meet Founder</a></li>
+            <li><a href="blog.html"><i class="bi bi-chevron-right text-orange me-1"></i> Blog & Tips</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right text-orange me-1"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 3 -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Top Categories</h5>
+          <ul class="footer-links">
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Full-Stack Web Dev</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Flutter Mobile Apps</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> UI/UX Figma Design</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Cyber Security</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Python & AI</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 4 -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Direct Contact</h5>
+          <ul class="footer-links text-white-50">
+            <li class="d-flex align-items-start gap-2 mb-3">
+              <i class="bi bi-geo-alt-fill text-orange mt-1"></i>
+              <span>Mogadishu, Somalia</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-envelope-fill text-orange"></i>
+              <a href="mailto:Khaalidcabdicabdulle17@gmail.com" class="text-white-50">Khaalidcabdicabdulle17@gmail.com</a>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-telephone-fill text-orange"></i>
+              <a href="tel:+252615676383" class="text-white-50">+252 615 676383</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-white-50">
+        <p class="mb-0">&copy; 2026 Tech With Khaalid. Founded by Eng. Khaalid Cabdi Cabdulle. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

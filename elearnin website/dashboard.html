@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Tech With Khaalid</title>
+  <meta name="description" content="Tech With Khaalid Admin Analytics Dashboard. Manage students, courses, revenue, and educational performance.">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Google Fonts Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="dashboard-wrapper">
+    <!-- ==================== RESPONSIVE SIDEBAR ==================== -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon-box">
+          <i class="bi bi-code-slash"></i>
+        </div>
+        <span class="fs-5 fw-bold text-white">Tech With <span class="text-orange">Khaalid</span></span>
+      </div>
+
+      <ul class="sidebar-nav">
+        <li><a href="#" class="active"><i class="bi bi-speedometer2"></i> Dashboard Overview</a></li>
+        <li><a href="courses.html"><i class="bi bi-journal-code"></i> Course Management</a></li>
+        <li><a href="#"><i class="bi bi-people-fill"></i> Students Directory</a></li>
+        <li><a href="#"><i class="bi bi-person-workspace"></i> Instructors</a></li>
+        <li><a href="#"><i class="bi bi-bar-chart-line-fill"></i> Analytics & Revenue</a></li>
+        <li><a href="blog.html"><i class="bi bi-journal-text"></i> Blog Posts</a></li>
+        <li><a href="founder.html"><i class="bi bi-person-badge-fill"></i> Founder Profile</a></li>
+        <li><a href="contact.html"><i class="bi bi-envelope-fill"></i> Messages</a></li>
+        <li><a href="#"><i class="bi bi-gear-fill"></i> Platform Settings</a></li>
+      </ul>
+
+      <div class="mt-auto pt-4 border-top border-secondary">
+        <a href="index.html" class="btn btn-custom-outline-orange w-100"><i class="bi bi-box-arrow-left"></i> Exit To Main Site</a>
+      </div>
+    </aside>
+
+    <!-- ==================== MAIN DASHBOARD CONTENT AREA ==================== -->
+    <main class="dashboard-main">
+      <!-- TOP NAVBAR -->
+      <header class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn btn-light d-lg-none" type="button" id="sidebarToggleBtn">
+            <i class="bi bi-list fs-4"></i>
+          </button>
+          
+          <div class="d-none d-md-flex align-items-center bg-light-custom px-3 py-2 rounded-pill border" style="width: 300px;">
+            <i class="bi bi-search text-muted me-2"></i>
+            <input type="text" class="border-0 bg-transparent" placeholder="Search analytics, students..." style="outline: none; width: 100%;">
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+          <!-- Dark/Light Theme Toggle -->
+          <button class="btn btn-outline-secondary rounded-circle" id="themeToggleBtn" title="Toggle Dark/Light Mode" style="width:40px; height:40px; padding:0;">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+
+          <!-- Notifications Dropdown -->
+          <div class="dropdown">
+            <button class="btn btn-outline-secondary rounded-circle position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="width:40px; height:40px; padding:0;">
+              <i class="bi bi-bell-fill"></i>
+              <span class="position-absolute top-0 start-100 translate-middle p-1 bg-orange border border-light rounded-circle">
+                <span class="visually-hidden">New alerts</span>
+              </span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end shadow-lg p-3" style="width: 320px;">
+              <h6 class="dropdown-header text-navy fw-bold fs-6 ps-0">Notifications (3)</h6>
+              <li><hr class="dropdown-divider"></li>
+              <li class="mb-2">
+                <a class="dropdown-item p-2 rounded" href="#">
+                  <small class="text-orange fw-bold d-block"><i class="bi bi-person-plus-fill me-1"></i> New Student Enrolled</small>
+                  <span class="small text-muted">Amina Axmed joined Full-Stack Web Dev Bootcamp.</span>
+                </a>
+              </li>
+              <li class="mb-2">
+                <a class="dropdown-item p-2 rounded" href="#">
+                  <small class="text-success fw-bold d-block"><i class="bi bi-cash-stack me-1"></i> Payment Received</small>
+                  <span class="small text-muted">$49.99 course enrollment payment verified.</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item p-2 rounded" href="#">
+                  <small class="text-primary fw-bold d-block"><i class="bi bi-chat-text-fill me-1"></i> New Contact Message</small>
+                  <span class="small text-muted">Inquiry received regarding Flutter course.</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Profile Dropdown -->
+          <div class="dropdown">
+            <a href="#" class="d-flex align-items-center gap-2 text-decoration-none dropdown-toggle" data-bs-toggle="dropdown">
+              <img src="image/khaalid.jpeg" alt="Eng. Khaalid" class="rounded-circle border border-2 border-warning" style="width:42px; height:42px; object-fit:cover;">
+              <div class="d-none d-md-block text-start">
+                <h6 class="mb-0 fw-bold text-navy" style="font-size:0.9rem;">Eng. Khaalid</h6>
+                <small class="text-muted" style="font-size:0.75rem;">Administrator</small>
+              </div>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-lg">
+              <li><a class="dropdown-item" href="founder.html"><i class="bi bi-person-fill text-orange me-2"></i> View Profile</a></li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-gear-fill me-2"></i> Account Settings</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item text-danger" href="index.html"><i class="bi bi-box-arrow-right me-2"></i> Log Out</a></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <!-- DASHBOARD MAIN BODY -->
+      <div class="dashboard-content">
+        
+        <!-- WELCOME BANNER -->
+        <div class="glass-card-dark p-4 rounded-4 mb-4 position-relative overflow-hidden">
+          <div class="row align-items-center">
+            <div class="col-md-8">
+              <span class="badge bg-orange text-white px-3 py-1 mb-2"><i class="bi bi-speedometer me-1"></i> Admin Panel</span>
+              <h2 class="text-white fw-bold mb-2">Welcome Back, Eng. Khaalid Cabdi Cabdulle! 🚀</h2>
+              <p class="text-white-50 mb-0">Here is what is happening across the Tech With Khaalid e-learning platform today.</p>
+            </div>
+            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+              <a href="courses.html" class="btn btn-custom-secondary"><i class="bi bi-plus-circle-fill"></i> Add New Course</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- KEY STATS METRICS GRID -->
+        <div class="row g-4 mb-4">
+          <!-- Stat 1: Total Students -->
+          <div class="col-xl-3 col-sm-6">
+            <div class="stat-card">
+              <div>
+                <span class="text-muted small fw-semibold">Total Students</span>
+                <h3 class="fw-bold text-navy mb-0">15,240</h3>
+                <small class="text-success"><i class="bi bi-arrow-up-short"></i> +12% this month</small>
+              </div>
+              <div class="stat-icon bg-navy text-white">
+                <i class="bi bi-people-fill"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stat 2: Total Courses -->
+          <div class="col-xl-3 col-sm-6">
+            <div class="stat-card">
+              <div>
+                <span class="text-muted small fw-semibold">Total Courses</span>
+                <h3 class="fw-bold text-orange mb-0">124</h3>
+                <small class="text-success"><i class="bi bi-arrow-up-short"></i> +5 new courses</small>
+              </div>
+              <div class="stat-icon bg-orange text-white">
+                <i class="bi bi-journal-code"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stat 3: Total Instructors -->
+          <div class="col-xl-3 col-sm-6">
+            <div class="stat-card">
+              <div>
+                <span class="text-muted small fw-semibold">Total Instructors</span>
+                <h3 class="fw-bold text-navy mb-0">18</h3>
+                <small class="text-muted"><i class="bi bi-dash"></i> Active mentors</small>
+              </div>
+              <div class="stat-icon bg-navy text-white">
+                <i class="bi bi-person-workspace"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stat 4: Revenue Card -->
+          <div class="col-xl-3 col-sm-6">
+            <div class="stat-card">
+              <div>
+                <span class="text-muted small fw-semibold">Total Revenue</span>
+                <h3 class="fw-bold text-success mb-0">$48,920</h3>
+                <small class="text-success"><i class="bi bi-arrow-up-short"></i> +18.4% growth</small>
+              </div>
+              <div class="stat-icon bg-success text-white">
+                <i class="bi bi-currency-dollar"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CHARTS & QUICK ACTIONS ROW -->
+        <div class="row g-4 mb-4">
+          <!-- Progress Charts UI -->
+          <div class="col-lg-8">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h5 class="fw-bold text-navy mb-0"><i class="bi bi-bar-chart-fill text-orange me-2"></i> Monthly Enrollment & Revenue Analytics</h5>
+                <select class="form-select form-select-sm w-auto rounded-pill">
+                  <option>Year 2026</option>
+                  <option>Year 2025</option>
+                </select>
+              </div>
+
+              <!-- Bar Chart UI Graphic representation -->
+              <div class="d-flex align-items-end justify-content-between pt-4 pb-2 px-2 border-bottom text-center" style="height: 220px;">
+                <div class="d-flex flex-column align-items-center gap-2 h-100 justify-content-end" style="width:8%;">
+                  <div class="bg-navy rounded-top w-100" style="height: 40%;"></div>
+                  <small class="text-muted">Jan</small>
+                </div>
+                <div class="d-flex flex-column align-items-center gap-2 h-100 justify-content-end" style="width:8%;">
+                  <div class="bg-navy rounded-top w-100" style="height: 55%;"></div>
+                  <small class="text-muted">Feb</small>
+                </div>
+                <div class="d-flex flex-column align-items-center gap-2 h-100 justify-content-end" style="width:8%;">
+                  <div class="bg-navy rounded-top w-100" style="height: 45%;"></div>
+                  <small class="text-muted">Mar</small>
+                </div>
+                <div class="d-flex flex-column align-items-center gap-2 h-100 justify-content-end" style="width:8%;">
+                  <div class="bg-navy rounded-top w-100" style="height: 70%;"></div>
+                  <small class="text-muted">Apr</small>
+                </div>
+                <div class="d-flex flex-column align-items-center gap-2 h-100 justify-content-end" style="width:8%;">
+                  <div class="bg-navy rounded-top w-100" style="height: 65%;"></div>
+                  <small class="text-muted">May</small>
+                </div>
+                <div class="d-flex flex-column align-items-center gap-2 h-100 justify-content-end" style="width:8%;">
+                  <div class="bg-navy rounded-top w-100" style="height: 80%;"></div>
+                  <small class="text-muted">Jun</small>
+                </div>
+                <div class="d-flex flex-column align-items-center gap-2 h-100 justify-content-end" style="width:8%;">
+                  <div class="bg-orange rounded-top w-100 shadow-sm" style="height: 95%;"></div>
+                  <small class="fw-bold text-orange">Jul</small>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-center gap-4 mt-3">
+                <span class="small"><i class="bi bi-circle-fill text-navy me-1"></i> Course Sales</span>
+                <span class="small"><i class="bi bi-circle-fill text-orange me-1"></i> Peak Revenue</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Actions & Calendar Widget -->
+          <div class="col-lg-4">
+            <div class="glass-card p-4 h-100 d-flex flex-direction-column justify-content-between">
+              <div>
+                <h5 class="fw-bold text-navy mb-3"><i class="bi bi-lightning-charge-fill text-orange me-2"></i> Quick Actions</h5>
+                <div class="d-grid gap-2 mb-4">
+                  <button type="button" class="btn btn-outline-primary text-start rounded-3"><i class="bi bi-journal-plus me-2 text-orange"></i> Create New Course</button>
+                  <button type="button" class="btn btn-outline-primary text-start rounded-3"><i class="bi bi-person-plus-fill me-2 text-orange"></i> Add New Student</button>
+                  <button type="button" class="btn btn-outline-primary text-start rounded-3"><i class="bi bi-envelope-paper-fill me-2 text-orange"></i> Broadcast Newsletter</button>
+                  <button type="button" class="btn btn-outline-primary text-start rounded-3"><i class="bi bi-file-earmark-pdf-fill me-2 text-orange"></i> Export Monthly Report</button>
+                </div>
+              </div>
+
+              <!-- Calendar Widget -->
+              <div class="p-3 bg-light-custom rounded-3 border">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h6 class="fw-bold text-navy mb-0"><i class="bi bi-calendar-event-fill text-navy me-2"></i> July 2026</h6>
+                  <span class="badge bg-navy">Live Schedule</span>
+                </div>
+                <small class="text-muted d-block mb-1">Today: Day 32 of 60-Day Challenge</small>
+                <div class="progress progress-custom">
+                  <div class="progress-bar progress-bar-orange" style="width: 53%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RECENT TABLES ROW -->
+        <div class="row g-4">
+          <!-- Recent Students Table -->
+          <div class="col-lg-7">
+            <div class="glass-card p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="fw-bold text-navy mb-0">Recent Enrolled Students</h5>
+                <a href="#" class="btn btn-sm btn-custom-outline">View All</a>
+              </div>
+
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead class="table-light">
+                    <tr>
+                      <th>Student</th>
+                      <th>Enrolled Course</th>
+                      <th>Date</th>
+                      <th>Status</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="fw-semibold text-navy">Amina Axmed</td>
+                      <td>Full-Stack Web Dev</td>
+                      <td class="small text-muted">Jul 20, 2026</td>
+                      <td><span class="badge bg-success-subtle text-success border border-success-subtle">Paid</span></td>
+                      <td><button class="btn btn-sm btn-light"><i class="bi bi-eye"></i></button></td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-navy">Axmed Xasan</td>
+                      <td>Flutter & Firebase</td>
+                      <td class="small text-muted">Jul 19, 2026</td>
+                      <td><span class="badge bg-success-subtle text-success border border-success-subtle">Paid</span></td>
+                      <td><button class="btn btn-sm btn-light"><i class="bi bi-eye"></i></button></td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-navy">Hodan Cumar</td>
+                      <td>UI/UX Figma Systems</td>
+                      <td class="small text-muted">Jul 18, 2026</td>
+                      <td><span class="badge bg-warning-subtle text-warning border border-warning-subtle">Pending</span></td>
+                      <td><button class="btn btn-sm btn-light"><i class="bi bi-eye"></i></button></td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-navy">Mustafa Cali</td>
+                      <td>Cyber Security Guide</td>
+                      <td class="small text-muted">Jul 17, 2026</td>
+                      <td><span class="badge bg-success-subtle text-success border border-success-subtle">Paid</span></td>
+                      <td><button class="btn btn-sm btn-light"><i class="bi bi-eye"></i></button></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Courses Table -->
+          <div class="col-lg-5">
+            <div class="glass-card p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="fw-bold text-navy mb-0">Top Active Courses</h5>
+                <a href="courses.html" class="btn btn-sm btn-custom-outline">Catalog</a>
+              </div>
+
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead class="table-light">
+                    <tr>
+                      <th>Course Title</th>
+                      <th>Students</th>
+                      <th>Rating</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="fw-semibold text-navy">Full-Stack Bootcamp</td>
+                      <td>2,450</td>
+                      <td><i class="bi bi-star-fill text-warning"></i> 4.9</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-navy">Flutter & Firebase</td>
+                      <td>1,890</td>
+                      <td><i class="bi bi-star-fill text-warning"></i> 4.8</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-navy">Python AI Masterclass</td>
+                      <td>3,100</td>
+                      <td><i class="bi bi-star-fill text-warning"></i> 4.9</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold text-navy">Node.js Backend API</td>
+                      <td>1,680</td>
+                      <td><i class="bi bi-star-fill text-warning"></i> 4.9</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Lightweight UI Toggle Scripts (Dark Mode & Mobile Sidebar) -->
+  <script>
+    // Theme Toggle Script
+    const themeBtn = document.getElementById('themeToggleBtn');
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+      const icon = themeBtn.querySelector('i');
+      if (document.body.classList.contains('dark-mode')) {
+        icon.className = 'bi bi-sun-fill text-warning';
+      } else {
+        icon.className = 'bi bi-moon-stars-fill';
+      }
+    });
+
+    // Sidebar Toggle for Mobile
+    const sidebarToggleBtn = document.getElementById('sidebarToggleBtn');
+    const sidebar = document.getElementById('dashboardSidebar');
+    if (sidebarToggleBtn) {
+      sidebarToggleBtn.addEventListener('click', () => {
+        sidebar.classList.toggle('show');
+      });
+    }
+  </script>
+</body>
+</html>

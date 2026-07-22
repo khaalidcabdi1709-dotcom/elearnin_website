@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Courses | Tech With Khaalid</title>
+  <meta name="description" content="Browse our catalog of premium Web Development, Mobile Apps, UI/UX, and AI courses. Learn from Eng. Khaalid Cabdi Cabdulle.">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Google Fonts Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-icon-box">
+          <i class="bi bi-code-slash"></i>
+        </div>
+        <span>Tech With <span class="text-orange">Khaalid</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="founder.html">Founder</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <a href="dashboard.html" class="btn btn-custom-outline me-2"><i class="bi bi-speedometer2"></i> Dashboard</a>
+          <a href="courses.html" class="btn btn-custom-secondary"><i class="bi bi-rocket-takeoff-fill"></i> Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== COURSES HERO ==================== -->
+  <header class="hero-section text-center py-5">
+    <div class="container">
+      <span class="badge-subtle-orange mb-3"><i class="bi bi-book-half"></i> Comprehensive Tech Catalog</span>
+      <h1 class="hero-title mb-3">Explore Our <span class="text-gradient-orange">Premium Courses</span></h1>
+      <p class="section-description">Master modern technologies with practical, project-based courses designed to land you high-paying tech jobs.</p>
+    </div>
+  </header>
+
+  <!-- ==================== COURSE FILTER ==================== -->
+  <section class="py-4 bg-white border-bottom">
+    <div class="container">
+      <div class="glass-card p-4">
+        <form class="row g-3 align-items-center">
+          <!-- Category Filter -->
+          <div class="col-md-3">
+            <label class="form-label fw-bold text-navy mb-1"><i class="bi bi-grid-3x3-gap-fill text-orange me-1"></i> Category</label>
+            <select class="form-select rounded-pill">
+              <option selected>All Categories</option>
+              <option>Web Development</option>
+              <option>Mobile Development</option>
+              <option>UI/UX Design</option>
+              <option>Artificial Intelligence</option>
+              <option>Cyber Security</option>
+              <option>Data Science</option>
+            </select>
+          </div>
+
+          <!-- Level Filter -->
+          <div class="col-md-3">
+            <label class="form-label fw-bold text-navy mb-1"><i class="bi bi-bar-chart-fill text-orange me-1"></i> Level</label>
+            <select class="form-select rounded-pill">
+              <option selected>All Levels</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced Masterclass</option>
+            </select>
+          </div>
+
+          <!-- Price Filter -->
+          <div class="col-md-3">
+            <label class="form-label fw-bold text-navy mb-1"><i class="bi bi-tag-fill text-orange me-1"></i> Price</label>
+            <select class="form-select rounded-pill">
+              <option selected>All Prices</option>
+              <option>Free Courses</option>
+              <option>Premium ($20 - $50)</option>
+              <option>Masterclasses ($50+)</option>
+            </select>
+          </div>
+
+          <!-- Search Input -->
+          <div class="col-md-3 mt-md-4">
+            <button type="button" class="btn btn-custom-secondary w-100 rounded-pill"><i class="bi bi-funnel-fill me-1"></i> Apply Filter</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COURSES GRID ==================== -->
+  <section class="section-padding bg-light-custom">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="fw-bold text-navy mb-0">Showing 9 Professional Courses</h3>
+        <span class="text-muted small">Updated July 2026</span>
+      </div>
+
+      <div class="row g-4">
+        <!-- Course 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Full Stack">
+              <span class="course-badge">Best Seller</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 48 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 2,450 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Full-Stack Web Development Bootcamp 2026</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Eng. Khaalid Cabdi Cabdulle</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price">$49.99</span>
+                  <small class="text-muted text-decoration-line-through ms-1">$99.99</small>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-primary rounded-pill">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="Flutter">
+              <span class="course-badge" style="background: var(--primary);">Featured</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 36 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 1,890 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Flutter & Firebase Mobile App Mastery</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Eng. Khaalid Cabdi Cabdulle</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price">$44.99</span>
+                  <small class="text-muted text-decoration-line-through ms-1">$89.99</small>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-primary rounded-pill">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80" alt="UI UX">
+              <span class="course-badge">Trending</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 24 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 1,200 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Modern UI/UX Design System with Figma</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Sarah Jenkins</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price">$39.99</span>
+                  <small class="text-muted text-decoration-line-through ms-1">$79.99</small>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-primary rounded-pill">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 4 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=600&q=80" alt="Cyber Security">
+              <span class="course-badge">Hot</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 30 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 1,450 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Ethical Hacking & Network Defense Guide</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Eng. Khaalid Cabdi Cabdulle</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price">$49.99</span>
+                  <small class="text-muted text-decoration-line-through ms-1">$94.99</small>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-primary rounded-pill">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 5 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" alt="Python AI">
+              <span class="course-badge" style="background: var(--primary);">New</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 52 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 3,100 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Python Data Science & Machine Learning AI</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Dr. Alex Rivera</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price">$59.99</span>
+                  <small class="text-muted text-decoration-line-through ms-1">$119.99</small>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-primary rounded-pill">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 6 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Node Backend">
+              <span class="course-badge">Popular</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 28 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 1,680 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Node.js, Express & MongoDB Backend Engineering</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Eng. Khaalid Cabdi Cabdulle</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price">$42.99</span>
+                  <small class="text-muted text-decoration-line-through ms-1">$84.99</small>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-primary rounded-pill">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 7 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="HTML CSS Bootstrap">
+              <span class="course-badge" style="background: var(--secondary);">Free</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 14 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 5,200 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Responsive Web Design with Bootstrap 5</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Eng. Khaalid Cabdi Cabdulle</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price text-success">FREE</span>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-secondary rounded-pill">Start Free</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 8 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Data Analytics">
+              <span class="course-badge">Pro</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 32 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 980 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">SQL & Database Architecture Masterclass</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Eng. Khaalid Cabdi Cabdulle</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price">$34.99</span>
+                  <small class="text-muted text-decoration-line-through ms-1">$69.99</small>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-primary rounded-pill">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 9 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="course-card">
+            <div class="course-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="Git Github">
+              <span class="course-badge" style="background: var(--secondary);">Free</span>
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span><i class="bi bi-clock me-1 text-orange"></i> 8 Hours</span>
+                <span><i class="bi bi-people me-1 text-navy"></i> 4,100 Students</span>
+              </div>
+              <h5 class="course-title"><a href="#" class="text-navy">Git & GitHub Version Control Essentials</a></h5>
+              <div class="course-instructor">
+                <i class="bi bi-person-circle text-orange"></i>
+                <span>Eng. Khaalid Cabdi Cabdulle</span>
+              </div>
+              <div class="course-footer">
+                <div>
+                  <span class="course-price text-success">FREE</span>
+                </div>
+                <a href="#" class="btn btn-sm btn-custom-secondary rounded-pill">Start Free</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ACCORDION ==================== -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-description">Everything you need to know about enrolling in Tech With Khaalid courses.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="accordion custom-accordion" id="courseFaqAccordion">
+            <!-- FAQ Item 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="true" aria-controls="faqCollapseOne">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> How long do I have access to course materials?
+                </button>
+              </h2>
+              <div id="faqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="faqHeadingOne" data-bs-parent="#courseFaqAccordion">
+                <div class="accordion-body text-muted">
+                  You get <strong>lifetime access</strong> to all course lectures, downloadable code assets, exercise files, and future updates once enrolled.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                  <i class="bi bi-award-fill text-orange me-2"></i> Will I get a completion certificate?
+                </button>
+              </h2>
+              <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#courseFaqAccordion">
+                <div class="accordion-body text-muted">
+                  Yes! Upon successfully completing all modules and capstone projects in a course, you will receive a verifiable certificate signed by Eng. Khaalid Cabdi Cabdulle.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                  <i class="bi bi-laptop-fill text-orange me-2"></i> Are there any prerequisites for beginner courses?
+                </button>
+              </h2>
+              <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#courseFaqAccordion">
+                <div class="accordion-body text-muted">
+                  No prior programming background is required for beginner courses! We start from basic syntax and gradually build up to advanced real-world projects.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="faqHeadingFour">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+                  <i class="bi bi-chat-dots-fill text-orange me-2"></i> Can I ask questions if I get stuck on a coding lesson?
+                </button>
+              </h2>
+              <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#courseFaqAccordion">
+                <div class="accordion-body text-muted">
+                  Absolutely! Each course includes a dedicated Q&A forum and access to our private student Discord community where mentors and Eng. Khaalid provide answers.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Footer Column 1 -->
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand text-white mb-3 d-inline-flex align-items-center gap-2" href="index.html">
+            <div class="brand-icon-box">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <span class="fs-4 fw-bold">Tech With <span class="text-orange">Khaalid</span></span>
+          </a>
+          <p class="text-white-50 mb-4 pe-lg-4">Empowering the next generation of software engineers with cutting-edge skills in Web Development, Mobile Apps, AI, and Modern System Architecture.</p>
+          <div class="d-flex gap-2">
+            <a href="https://github.com" target="_blank" class="social-icon-btn"><i class="bi bi-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon-btn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://facebook.com" target="_blank" class="social-icon-btn"><i class="bi bi-facebook"></i></a>
+            <a href="https://youtube.com" target="_blank" class="social-icon-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Footer Column 2 -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right text-orange me-1"></i> Home</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> All Courses</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right text-orange me-1"></i> About Us</a></li>
+            <li><a href="founder.html"><i class="bi bi-chevron-right text-orange me-1"></i> Meet Founder</a></li>
+            <li><a href="blog.html"><i class="bi bi-chevron-right text-orange me-1"></i> Blog & Tips</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right text-orange me-1"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 3 -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Top Categories</h5>
+          <ul class="footer-links">
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Full-Stack Web Dev</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Flutter Mobile Apps</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> UI/UX Figma Design</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Cyber Security</a></li>
+            <li><a href="courses.html"><i class="bi bi-chevron-right text-orange me-1"></i> Python & AI</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 4 -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Direct Contact</h5>
+          <ul class="footer-links text-white-50">
+            <li class="d-flex align-items-start gap-2 mb-3">
+              <i class="bi bi-geo-alt-fill text-orange mt-1"></i>
+              <span>Mogadishu, Somalia</span>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-envelope-fill text-orange"></i>
+              <a href="mailto:Khaalidcabdicabdulle17@gmail.com" class="text-white-50">Khaalidcabdicabdulle17@gmail.com</a>
+            </li>
+            <li class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-telephone-fill text-orange"></i>
+              <a href="tel:+252615676383" class="text-white-50">+252 615 676383</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-white-50">
+        <p class="mb-0">&copy; 2026 Tech With Khaalid. Founded by Eng. Khaalid Cabdi Cabdulle. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
